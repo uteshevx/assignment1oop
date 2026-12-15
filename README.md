@@ -26,8 +26,8 @@ java -cp out PetriTests
 ## *Tests*
 ![All tests passing](docs/screenshots/tests.png)
 
-## Class Diagramm
-![Class-Diagramm](docs/screenshots/classes.png)
+## Class Diagram
+![Class Diagram](docs/screenshots/classes.png)
 
 
 ## Design questions and bug

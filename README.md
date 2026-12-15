@@ -36,13 +36,15 @@ java -cp out PetriTests
 
 *The lifecycle of the microbe strictly regulates these fields. A daughter's generation is one higher than her parent's, a microbe's species never changes, and after construction its energy changes only through eating, living, or dividing. It would be possible for external code to violate these guidelines and produce invalid states if public setters were added.*
 
-**Why does `tick()` save the count before processing the microbes?**
+**Why does tick() save the count before processing the microbes?**
 
 *When daughters are born, the total number of microbes varies, but the saved before value remains constant. As a result, only the microbes that were present in the dish at the beginning of the tick are processed by both loops. Even if the division rules later change, any newly created daughters are skipped and will only begin acting on the subsequent tick.*
 
 **One bug I fixed**
 
 Initially, I accidentally created `Microbe.js`. To make IntelliJ treat it as a Java file, I renamed it to `Microbe.java`.
+
+Because IntelliJ IDEA did not have a Java module selected in the run configuration, I was unable to execute the program. I created a run configuration for Main after adjusting the project SDK and compiler output folder. The program then successfully launched.
 
 ## AI use
 

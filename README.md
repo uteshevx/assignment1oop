@@ -46,6 +46,6 @@ Initially, I accidentally created `Microbe.js`. To make IntelliJ treat it as a J
 
 ## AI use
 
-*I used AI tools like Gemini and ChatGPT. Gemini was used as a coding assistant during implementation, and ChatGPT was used to create the class diagram, review the README structure, and make sure the project complied with all submission requirements.*
+*I used ChatGPT and Gemini, two AI tools, for this project. ChatGPT was used to create the class diagram, review the README structure, and make sure everything was ready for submission, while Gemini served as an assistant, giving me instructions that I wrote down as code.*
 
 
